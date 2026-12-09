@@ -1,0 +1,158 @@
+{
+  "strategy": [
+    [
+      "Can strategy be a separate engagement?",
+      "Yes. We can define a focused planning engagement with agreed inputs and outputs. It may establish direction before a later design or build scope is confirmed."
+    ],
+    [
+      "What do you need from us?",
+      "The business context, existing website/content where relevant, known priorities and access to the people who can resolve key questions. Any additional inputs are agreed for the engagement."
+    ],
+    [
+      "Will you research our customers?",
+      "Customer interviews, testing or other primary research are included only where the method, recruitment, responsibilities and analysis are explicitly scoped. Existing evidence can inform planning without being presented as new research."
+    ],
+    [
+      "Is website copy included?",
+      "Copywriting is not automatically included. The brief defines whether we are planning the content structure, editing supplied text or writing agreed pages, and who approves factual claims."
+    ],
+    [
+      "Can we plan around an existing website?",
+      "Yes. The starting point can include reviewing current pages, content and constraints to decide what to keep, revise or replace. Migration, technical audits and access requirements are separately defined where needed."
+    ],
+    [
+      "What happens after planning?",
+      "Review and agree the outputs and recommended next steps. Design, development or further research can then be scoped using those decisions. Approval of a planning engagement does not automatically approve a later build."
+    ]
+  ],
+  "ux-ui": [
+    [
+      "Can UX/UI be a separate project?",
+      "Yes. We can scope a focused design engagement with agreed inputs, page types and handover. Clarify who will implement it and which technical constraints must inform the design."
+    ],
+    [
+      "Can you redesign an existing website?",
+      "Yes. Existing pages, content and integrations can inform the redesign scope. Agree what should be retained, revised or removed rather than assuming everything needs replacing."
+    ],
+    [
+      "Will you carry out user research?",
+      "Primary research or user testing is included only when the method, recruitment, responsibilities and analysis are explicitly agreed. Existing audience evidence can inform decisions without being described as newly conducted research."
+    ],
+    [
+      "Which screens and pages are included?",
+      "The proposal identifies page templates, important variants, responsive layouts and interaction states. Additional pages or materially different flows are discussed as scope changes."
+    ],
+    [
+      "Is development included?",
+      "Design can be a separate engagement or part of an agreed website project. Development is included only where the build scope and responsibilities are explicitly defined."
+    ],
+    [
+      "How are revisions agreed?",
+      "Set review milestones, revision allowances and decision ownership in the engagement. Consolidated feedback helps resolve decisions; new requirements may affect scope and timing."
+    ]
+  ],
+  "ongoing-improvement": [
+    [
+      "Is ongoing support required after launch?",
+      "No. Ongoing work is a separate engagement with its own scope and terms. The original website agreement defines its handover and any included release support."
+    ],
+    [
+      "Can you support a website you did not build?",
+      "We can review the platform, access and requirements before agreeing whether support is suitable. Unsupported dependencies, major technical issues or missing access may require separate work first."
+    ],
+    [
+      "What work can be included?",
+      "The scope can cover agreed care, content/page changes and useful experience improvements. The proposal defines the actual tasks, capacity, dependencies and implementation responsibilities."
+    ],
+    [
+      "Is SEO included?",
+      "Only the search-related work explicitly included in the agreement. Dedicated research, writing, technical SEO and ongoing search review may need a separate service scope and appropriate specialist ownership."
+    ],
+    [
+      "How do you prioritise requests?",
+      "Discuss business relevance, urgency, available evidence, dependencies and effort. Agree which work fits the engagement and which requests need further definition or a separate project."
+    ],
+    [
+      "How are capacity and response times agreed?",
+      "They are defined in the engagement, together with communication and review arrangements. There is no automatic unlimited work, instant turnaround or 24-hour support promise."
+    ]
+  ],
+  "seo": [
+    [
+      "What can an SEO engagement include?",
+      "The proposal defines the review, implementation and reporting included for your website. That can cover relevant page/content work and technical improvements according to the agreed priorities and available capability."
+    ],
+    [
+      "Is SEO included in a website build?",
+      "Agreed technical and page-level foundations can form part of the website scope. Detailed research, ongoing content and continued SEO work are specified separately rather than assumed to be included automatically."
+    ],
+    [
+      "Can you guarantee rankings?",
+      "No. Search rankings, inclusion and traffic outcomes are not guaranteed. We can define the work, explain its rationale and review the available evidence without promising a particular position or lead volume."
+    ],
+    [
+      "How long does SEO take?",
+      "The work and the response in search are different timelines. Effects vary by website, change and search context. We agree delivery milestones and appropriate review points rather than promise that every site will achieve an outcome within a fixed period."
+    ],
+    [
+      "Who supplies content and implements changes?",
+      "The proposal identifies writing, factual approval, platform access, development and specialist responsibilities. Recommendations do not automatically include writing every page or rebuilding an unsupported platform."
+    ],
+    [
+      "Can you work on an existing website?",
+      "Yes, subject to its platform, access and scope. Existing useful content, URLs and integrations should inform the plan. A migration or major redesign needs its own content/URL and technical requirements."
+    ]
+  ],
+  "services": [
+    [
+      "Can we start with one service?",
+      "Yes. We can define a focused engagement where the inputs, responsibilities and deliverables are clear. We first check which existing decisions or assets it depends on."
+    ],
+    [
+      "Can you work with an existing website?",
+      "We can assess the existing setup and the work required before recommending an improvement, partial rebuild or new website. Access, platform limitations and existing integrations shape the scope."
+    ],
+    [
+      "Is SEO included in a website project?",
+      "Technical search foundations and any agreed page-level work can be included in the website scope. Research depth, ongoing content and continued SEO work are specified separately. The proposal defines what is included."
+    ],
+    [
+      "What happens after launch?",
+      "The agreed handover and release support are part of the project plan. Continued care, content and improvements can be arranged through a separate engagement with defined capacity and priorities."
+    ],
+    [
+      "What shapes the project scope?",
+      "Page types, content readiness, research, responsive designs, editing needs, integrations, language requirements and review responsibilities all affect the work. We agree these before confirming deliverables and timing."
+    ],
+    [
+      "What if we are not sure where to start?",
+      "Share the business context, current website and what feels difficult. We can identify the questions that need resolving and propose a useful starting scope. Complex discovery is defined as actual work, not an unlimited free audit."
+    ]
+  ],
+  "development": [
+    [
+      "What will be included?",
+      "The proposal defines the pages, features, responsibilities and acceptance criteria. Content production, integrations, migration and ongoing work are identified explicitly so the website scope is understandable before work begins."
+    ],
+    [
+      "Can you work with an existing design?",
+      "Yes, an existing design can be reviewed as part of the brief. We need to understand the available files, responsive layouts, interactions and any gaps before confirming the build scope."
+    ],
+    [
+      "How will we manage content?",
+      "We agree which content needs updating, who will make those changes and what handover is required. A CMS is useful when the editing requirements justify it; the choice follows the project needs."
+    ],
+    [
+      "What affects the timeline?",
+      "Page and feature scope, content readiness, integrations, feedback and approvals all affect the schedule. The project plan should account for those dependencies rather than promise one duration for every website."
+    ],
+    [
+      "What about SEO?",
+      "The proposal distinguishes agreed search foundations from ongoing SEO work. Technical checks, content changes, monitoring and specialist responsibilities must be defined; the website build does not guarantee rankings or traffic."
+    ],
+    [
+      "What happens after launch?",
+      "The handover explains the agreed responsibilities and next steps. If continuing maintenance or improvement is needed, it is covered by its own scope and arrangements."
+    ]
+  ]
+}

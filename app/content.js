@@ -1,0 +1,27 @@
+export const services = [
+  {id:'strategy',short:'Plan',name:'Strategy & Planning',description:'Research and direction.',lead:'Start with the decisions that shape the work.',points:[['Goals and audiences','Confirm the business objective and the people the website needs to reach.'],['Content and journeys','Map key pages and the tasks visitors need to complete.'],['Scope and priorities','Agree what to deliver first and who owns each decision.']],output:'An agreed website brief, page structure and priorities.'},
+  {id:'ux-ui',short:'Design',name:'UX/UI Design',description:'Clear, usable experiences.',lead:'From information to interface.',points:[['Structure','Organise key pages around what people need to find.'],['Wireframes','Resolve page hierarchy and key tasks before visual design.'],['Responsive design','Design layouts, components and interface states for different screens.']],output:'Responsive page designs, reusable components and agreed handover notes.'},
+  {id:'development',short:'Build',name:'Web Development',description:'Responsive development.',lead:'Every layer should support the next.',points:[['Business websites','A clear home for your services and expertise.'],['Service and product information','Organise details around buyer questions.'],['Campaign and content pages','Build focused journeys and a structure that can grow.']],output:'An agreed build, tested key journeys and a clear handover.'},
+  {id:'seo',short:'SEO',name:'SEO',description:'Search foundations.',lead:'Work on the pages people need.',points:[['Relevant content','Match page purpose and useful information to real search needs.'],['Connected structure','Organise pages and internal links so important content is easier to navigate.'],['Technical foundations','Review access, indexing directives and agreed technical issues.']],output:'A prioritised action plan, agreed implementation responsibilities and review notes.'},
+  {id:'ongoing-improvement',short:'Improve',name:'Ongoing Improvement',description:'Care and optimisation.',lead:'Launch is not the finish line.',points:[['Website care','Agreed checks, fixes and platform upkeep.'],['Website changes','Content updates, page changes and scoped enhancements.'],['Evidence-led improvement','Review useful journeys and prioritise the next change.']],output:'A visible work plan covering priorities, delivery and review.'}
+];
+export const projects = [
+  {id:'bilotta',name:'Bilotta Traders',sector:'Commodity trading',summary:'Product discovery connected to a contextual commodity enquiry.',image:'/bilotta/bilotta-home.jpg',sections:[['Product discovery','The catalogue groups products by category so visitors can narrow the list before opening a product.','/bilotta/bilotta-catalogue.jpg'],['Product details','Individual pages give buyers product information and a direct route to enquire.','/bilotta/bilotta-product.jpg'],['Transaction guidance','A dedicated page explains the transaction process.','/bilotta/bilotta-process.jpg'],['Contextual enquiry','The selected product carries through to the enquiry so visitors can keep their request specific.','/bilotta/bilotta-enquiry.jpg']]},
+  {id:'shining',name:'Shining Vacation Homes',sector:'Hospitality',summary:'Stay preferences connected to a requirements-led enquiry.',image:'/shining/shining-live-home.jpg',sections:[['Explore the stay','The site gives travellers a way to explore the Dubai stay experience before making an enquiry.','/shining/shining-live-story.jpg'],['Accommodation styles','Illustrative accommodation options help guests communicate their preferences.','/shining/shining-live-accommodation.jpg'],['Plan your stay','Visitors can share stay requirements before the team discusses suitable options.','/shining/shining-live-enquiry.jpg']]},
+  {id:'edukick',name:'EduKick',sector:'Football and education',summary:'Academy and program choices connected to admissions.',image:'/edukick/home.jpg',sections:[['Explore academies','Location and academy pages help families understand the destinations available.','/edukick/academy-england.jpg'],['Find a program','Visitors can filter programmes and review course information.','/edukick/programs-filter-spain.jpg'],['Understand admissions','Admissions information explains how to take the next step.','/edukick/admissions.jpg'],['Enquire with context','The selected program carries through to the enquiry.','/edukick/contact-program-context.jpg']]}
+];
+export const projectDecisions = {
+  bilotta: 'Product categories, transaction guidance and enquiry brought into one clear journey.',
+  shining: 'Accommodation types connected to a clear stay-enquiry route.',
+  edukick: 'Academy, program and admissions information organised around comparison.',
+};
+
+export const process = [
+  ['Discover','Understand goals, users and context.'],['Structure','Turn insight into a focused plan.'],['Design','Create a cohesive experience and UI.'],['Build & Check','Develop and validate with care.'],['Launch','Go live and set up for what’s next.']
+];
+export const faq = [
+  ['What can REVANOQ help with?','Strategy, UX/UI, development, SEO and ongoing improvement—scoped around your needs.'],
+  ['Can you improve an existing website?','Yes. We can agree a focused scope around the pages, content or enquiry journey that need work.'],
+  ['Is SEO included?','Search foundations and any ongoing work are defined in the project scope.'],
+  ['What happens after launch?','Website care, updates and ongoing improvements can be agreed separately.']
+];

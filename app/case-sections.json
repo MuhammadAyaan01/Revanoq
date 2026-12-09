@@ -1,0 +1,736 @@
+{
+  "bilotta": [
+    {
+      "id": "intro",
+      "nodes": [
+        {
+          "kind": "h1",
+          "text": "Bilotta Traders"
+        },
+        {
+          "kind": "p",
+          "text": "A commodity-trading website connecting product discovery, transaction guidance and a contextual enquiry."
+        },
+        {
+          "kind": "small",
+          "text": "SECTOR"
+        },
+        {
+          "kind": "small",
+          "text": "DELIVERY"
+        },
+        {
+          "kind": "image",
+          "src": "bilotta-home.jpg",
+          "text": "Bilotta Traders live website",
+          "width": 1265,
+          "height": 712
+        },
+        {
+          "kind": "figcaption",
+          "text": "Live website preview"
+        }
+      ]
+    },
+    {
+      "id": "context",
+      "nodes": [
+        {
+          "kind": "label",
+          "text": "PROJECT CONTEXT"
+        },
+        {
+          "kind": "h2",
+          "text": "A broad portfolio. A connected journey."
+        },
+        {
+          "kind": "p",
+          "text": "The website presents nine commodities across energy, agriculture, metals and steel. Product discovery, commercial detail and transaction guidance each have a clear place before a visitor contacts the business."
+        }
+      ]
+    },
+    {
+      "id": "catalogue",
+      "nodes": [
+        {
+          "kind": "label",
+          "text": "PRODUCT DISCOVERY"
+        },
+        {
+          "kind": "h2",
+          "text": "Find the relevant range."
+        },
+        {
+          "kind": "p",
+          "text": "The catalogue groups commodities by category. Selecting Metals narrows the visible list and preserves the selection in the page URL."
+        },
+        {
+          "kind": "image",
+          "src": "bilotta-catalogue.jpg",
+          "text": "Live Bilotta product catalogue",
+          "width": 1265,
+          "height": 712
+        },
+        {
+          "kind": "figcaption",
+          "text": "Product catalogue — category controls above the product grid"
+        },
+        {
+          "kind": "h3",
+          "text": "Filter with context"
+        },
+        {
+          "kind": "p",
+          "text": "The tested Metals filter showed three of nine commodities and updated the category in the URL."
+        },
+        {
+          "kind": "h3",
+          "text": "Keep the overview useful"
+        },
+        {
+          "kind": "p",
+          "text": "Each product preview pairs its category and short description with a route to a dedicated page."
+        }
+      ]
+    },
+    {
+      "id": "enquiry-journey",
+      "nodes": [
+        {
+          "kind": "label",
+          "text": "PRODUCT TO ENQUIRY"
+        },
+        {
+          "kind": "h2",
+          "text": "Carry the product into the conversation."
+        },
+        {
+          "kind": "p",
+          "text": "A product page introduces its application and commercial context. Its enquiry action opens the form with that commodity already selected."
+        },
+        {
+          "kind": "image",
+          "src": "bilotta-product.jpg",
+          "text": "Copper Cathode live detail page",
+          "width": 1265,
+          "height": 712
+        },
+        {
+          "kind": "figcaption",
+          "text": "Product detail — Copper Cathode"
+        },
+        {
+          "kind": "image",
+          "src": "bilotta-enquiry.jpg",
+          "text": "Live enquiry with Copper Cathode selected",
+          "width": 1265,
+          "height": 712
+        },
+        {
+          "kind": "figcaption",
+          "text": "Enquiry — commodity selection carried from the product"
+        },
+        {
+          "kind": "h3",
+          "text": "Preserve the starting point"
+        },
+        {
+          "kind": "p",
+          "text": "The tested Copper Cathode action carried product=copper-cathode into the enquiry URL and selected the matching commodity."
+        },
+        {
+          "kind": "h3",
+          "text": "Let detail expand"
+        },
+        {
+          "kind": "p",
+          "text": "Role, name and email form the required core. Additional commercial requirement fields sit inside an optional expandable area."
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "nodes": [
+        {
+          "kind": "label",
+          "text": "TRANSACTION INFORMATION"
+        },
+        {
+          "kind": "h2",
+          "text": "Make a long procedure navigable."
+        },
+        {
+          "kind": "p",
+          "text": "The transaction page groups the published ten-step procedure into Documentation, Banking & Verification, and Shipment. On-page links connect visitors to those groups."
+        },
+        {
+          "kind": "image",
+          "src": "bilotta-process.jpg",
+          "text": "Grouped transaction procedure",
+          "width": 1265,
+          "height": 712
+        },
+        {
+          "kind": "figcaption",
+          "text": "Transaction guidance — grouped navigation and numbered procedure"
+        }
+      ]
+    },
+    {
+      "id": "delivery",
+      "nodes": [
+        {
+          "kind": "label",
+          "text": "PROJECT DELIVERY"
+        },
+        {
+          "kind": "h2",
+          "text": "Design through development."
+        },
+        {
+          "kind": "p",
+          "text": "End-to-end website design and development across company information, catalogue browsing, product detail, transaction guidance and enquiry."
+        },
+        {
+          "kind": "h3",
+          "text": "Keep the journey on smaller screens."
+        },
+        {
+          "kind": "p",
+          "text": "The sampled mobile catalogue stacks product cards beneath wrapping category controls. A dedicated menu gives access to the same main routes."
+        },
+        {
+          "kind": "image",
+          "src": "bilotta-live-reviewed-phone-v3.png",
+          "text": "Professional phone mockup generated from observation of Bilotta’s live mobile catalogue",
+          "width": 933,
+          "height": 1686
+        },
+        {
+          "kind": "figcaption",
+          "text": "Generated device presentation · live layout reference"
+        }
+      ],
+      "scope": [
+        [
+          "UI/UX design",
+          "Information hierarchy, product presentation and connected enquiry entry points."
+        ],
+        [
+          "Website development",
+          "Page implementation, catalogue filtering and product-context enquiry behaviour."
+        ]
+      ],
+      "liveUrl": "https://bilottatraders.com/"
+    }
+  ],
+  "shining": [
+    {
+      "id": "intro",
+      "nodes": [
+        {
+          "kind": "h1",
+          "text": "Shining Vacation Homes"
+        },
+        {
+          "kind": "p",
+          "text": "A Dubai accommodation website connecting travel plans, accommodation styles and a stay enquiry."
+        },
+        {
+          "kind": "small",
+          "text": "SECTOR"
+        },
+        {
+          "kind": "small",
+          "text": "DELIVERY"
+        },
+        {
+          "kind": "image",
+          "src": "shining-live-home.jpg",
+          "text": "Shining Vacation Homes live website",
+          "width": 1265,
+          "height": 712
+        },
+        {
+          "kind": "figcaption",
+          "text": "Live website preview"
+        }
+      ]
+    },
+    {
+      "id": "context",
+      "nodes": [
+        {
+          "kind": "label",
+          "text": "PROJECT CONTEXT"
+        },
+        {
+          "kind": "h2",
+          "text": "Start with the stay someone has in mind."
+        },
+        {
+          "kind": "p",
+          "text": "The live website supports holiday and monthly-stay enquiries. It presents accommodation examples, then asks guests to share requirements so the business can discuss suitable available options."
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "nodes": [
+        {
+          "kind": "label",
+          "text": "EXPERIENCE DESIGN"
+        },
+        {
+          "kind": "h2",
+          "text": "Let the purpose shape the story."
+        },
+        {
+          "kind": "p",
+          "text": "City break, Time together and Longer stay tabs change the accommodation imagery and guidance. Visitors can explore a relevant scenario before continuing to the same enquiry route."
+        },
+        {
+          "kind": "image",
+          "src": "shining-live-story.jpg",
+          "text": "Live Time together story panel",
+          "width": 1265,
+          "height": 712
+        },
+        {
+          "kind": "figcaption",
+          "text": "Live stay-story selection — Time together"
+        },
+        {
+          "kind": "h3",
+          "text": "One coherent interaction"
+        },
+        {
+          "kind": "p",
+          "text": "Selecting Time together changed the image and explanatory panel while keeping a clear Plan your stay action."
+        },
+        {
+          "kind": "h3",
+          "text": "Guide without pretending to book"
+        },
+        {
+          "kind": "p",
+          "text": "The presentation helps guests describe what they want. Example imagery is distinguished from live accommodation availability."
+        }
+      ]
+    },
+    {
+      "id": "requirements",
+      "nodes": [
+        {
+          "kind": "label",
+          "text": "ACCOMMODATION TO ENQUIRY"
+        },
+        {
+          "kind": "h2",
+          "text": "Turn exploration into useful requirements."
+        },
+        {
+          "kind": "p",
+          "text": "Accommodation styles range from studios to villas. Their enquiry links lead to a shared form for contact information, stay type, dates, room preference and guests."
+        },
+        {
+          "kind": "image",
+          "src": "shining-live-accommodation.jpg",
+          "text": "Live accommodation styles",
+          "width": 983,
+          "height": 835
+        },
+        {
+          "kind": "figcaption",
+          "text": "Accommodation styles — examples rather than a live inventory"
+        },
+        {
+          "kind": "image",
+          "src": "shining-live-enquiry.jpg",
+          "text": "Current live requirements form",
+          "width": 983,
+          "height": 835
+        },
+        {
+          "kind": "figcaption",
+          "text": "Stay enquiry — contact and accommodation requirements"
+        },
+        {
+          "kind": "h3",
+          "text": "Set the right expectation"
+        },
+        {
+          "kind": "p",
+          "text": "The process explains sharing requirements, discussing options and confirming details. Sending an enquiry does not itself reserve a home."
+        },
+        {
+          "kind": "h3",
+          "text": "Answer questions before contact"
+        },
+        {
+          "kind": "p",
+          "text": "The FAQ clarifies accommodation examples, next steps, flexible plans, monthly stays and complete costs."
+        }
+      ]
+    },
+    {
+      "id": "delivery",
+      "nodes": [
+        {
+          "kind": "label",
+          "text": "PROJECT DELIVERY"
+        },
+        {
+          "kind": "h2",
+          "text": "From experience to implementation."
+        },
+        {
+          "kind": "p",
+          "text": "End-to-end website design and development across accommodation presentation, interactive stay stories and the requirements interface."
+        },
+        {
+          "kind": "h3",
+          "text": "Make the same purpose accessible on mobile."
+        },
+        {
+          "kind": "p",
+          "text": "The sampled mobile homepage stacks the introduction and accommodation imagery, while the Plan your stay action remains available in the header."
+        },
+        {
+          "kind": "image",
+          "src": "shining-professional-phone-mockup-v1.png",
+          "text": "Shining Vacation Homes homepage shown in a generated professional mobile device mockup",
+          "width": 851,
+          "height": 1847
+        },
+        {
+          "kind": "figcaption",
+          "text": "Mobile website · device presentation"
+        }
+      ],
+      "scope": [
+        [
+          "UI/UX design",
+          "Page hierarchy, stay-story interaction, accommodation presentation and enquiry flow."
+        ],
+        [
+          "Website development",
+          "Implementation of page layouts, selectable story panels, FAQ disclosure and enquiry interface."
+        ]
+      ],
+      "liveUrl": "https://shiningvacationhomes.com/"
+    }
+  ],
+  "edukick": [
+    {
+      "id": "intro",
+      "nodes": [
+        {
+          "kind": "h1",
+          "text": "EduKick"
+        },
+        {
+          "kind": "p",
+          "text": "An international football and education website connecting academy choices, program information and admissions enquiries."
+        },
+        {
+          "kind": "small",
+          "text": "SECTOR"
+        },
+        {
+          "kind": "small",
+          "text": "DELIVERY"
+        },
+        {
+          "kind": "image",
+          "src": "home.jpg",
+          "text": "EduKick live homepage",
+          "width": 1265,
+          "height": 712
+        },
+        {
+          "kind": "figcaption",
+          "text": "Live website preview"
+        }
+      ]
+    },
+    {
+      "id": "context",
+      "nodes": [
+        {
+          "kind": "label",
+          "text": "PROJECT CONTEXT"
+        },
+        {
+          "kind": "h2",
+          "text": "A complex choice. A clearer starting point."
+        },
+        {
+          "kind": "p",
+          "text": "Players and families need to consider football, education, location and life abroad together. The website separates these questions into connected academy, program, education, student-life and admissions routes."
+        },
+        {
+          "kind": "h3",
+          "text": "Different questions, distinct routes."
+        },
+        {
+          "kind": "p",
+          "text": "Destinations explain where a player could go. Program pages explain course formats. Education and student-life content address study and support needs."
+        },
+        {
+          "kind": "h3",
+          "text": "Current choices and historical context."
+        },
+        {
+          "kind": "p",
+          "text": "Supporting guides, founder history, alumni and legacy course pages remain accessible, while current availability is directed to admissions."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "nodes": [
+        {
+          "kind": "label",
+          "text": "ACADEMY COMPARISON"
+        },
+        {
+          "kind": "h2",
+          "text": "Compare the destination before the detail."
+        },
+        {
+          "kind": "p",
+          "text": "The academy directory places education, age/format and intake information beside each destination. Visitors can compare England, Spain, Germany and the USA before opening a dedicated academy page."
+        },
+        {
+          "kind": "image",
+          "src": "academy-comparison.jpg",
+          "text": "EduKick academy comparison table",
+          "width": 1265,
+          "height": 712
+        },
+        {
+          "kind": "figcaption",
+          "text": "Live comparison — destination, education, format and intake"
+        },
+        {
+          "kind": "h3",
+          "text": "A consistent comparison."
+        },
+        {
+          "kind": "p",
+          "text": "The same information categories let visitors assess destinations without treating different programs as interchangeable."
+        },
+        {
+          "kind": "h3",
+          "text": "Detail that connects onward."
+        },
+        {
+          "kind": "p",
+          "text": "Academy pages explain training, study, accommodation and welfare, then link to relevant programs and contextual enquiries."
+        }
+      ]
+    },
+    {
+      "id": "programs",
+      "nodes": [
+        {
+          "kind": "label",
+          "text": "PROGRAM DISCOVERY"
+        },
+        {
+          "kind": "h2",
+          "text": "Narrow the options around the player."
+        },
+        {
+          "kind": "p",
+          "text": "The program directory provides destination, player-age, duration and education controls. Cards keep course descriptions and key facts together before linking into the full guide."
+        },
+        {
+          "kind": "image",
+          "src": "programs.jpg",
+          "text": "EduKick live program directory and filters",
+          "width": 1265,
+          "height": 712
+        },
+        {
+          "kind": "figcaption",
+          "text": "Program directory — four comparison controls"
+        },
+        {
+          "kind": "h3",
+          "text": "A filter with visible feedback."
+        },
+        {
+          "kind": "p",
+          "text": "In the reviewed session, selecting Spain narrowed nine listed programs to three, with the result count updated on the page."
+        },
+        {
+          "kind": "h3",
+          "text": "Useful course summaries."
+        },
+        {
+          "kind": "p",
+          "text": "Age guidance, duration, education route and intake information sit alongside each course rather than relying on a title alone."
+        }
+      ]
+    },
+    {
+      "id": "enquiry-journey",
+      "nodes": [
+        {
+          "kind": "label",
+          "text": "PROGRAM TO ADMISSIONS"
+        },
+        {
+          "kind": "h2",
+          "text": "Keep the course in the conversation."
+        },
+        {
+          "kind": "p",
+          "text": "A course page connects football, study and planning details to an enquiry with the selected program carried forward."
+        },
+        {
+          "kind": "image",
+          "src": "program-english.jpg",
+          "text": "Football plus English course detail",
+          "width": 1265,
+          "height": 712
+        },
+        {
+          "kind": "figcaption",
+          "text": "Course detail — Football + English"
+        },
+        {
+          "kind": "image",
+          "src": "contact-program-context.jpg",
+          "text": "EduKick contextual enquiry with program filled",
+          "width": 1265,
+          "height": 712
+        },
+        {
+          "kind": "figcaption",
+          "text": "Enquiry — Football + English preserved"
+        },
+        {
+          "kind": "h3",
+          "text": "Preserve the selected program."
+        },
+        {
+          "kind": "p",
+          "text": "The tested course action opened an enquiry headed “About Football + English” and prefilled the destination/program field."
+        },
+        {
+          "kind": "h3",
+          "text": "An email-draft workflow."
+        },
+        {
+          "kind": "p",
+          "text": "The live contact page prepares an enquiry for an email app or copying into webmail. This presentation does not claim a direct backend submission or completed application."
+        }
+      ]
+    },
+    {
+      "id": "family-guidance",
+      "nodes": [
+        {
+          "kind": "label",
+          "text": "DECISION SUPPORT"
+        },
+        {
+          "kind": "h2",
+          "text": "Answer the questions beyond football."
+        },
+        {
+          "kind": "p",
+          "text": "Education routes, accommodation, welfare, eligibility and preparation have their own useful content. Admissions outlines the steps from choosing a direction to preparing for travel."
+        },
+        {
+          "kind": "image",
+          "src": "admissions.jpg",
+          "text": "EduKick admissions step guidance",
+          "width": 1265,
+          "height": 712
+        },
+        {
+          "kind": "figcaption",
+          "text": "Admissions — five stages with supporting preparation information"
+        },
+        {
+          "kind": "image",
+          "src": "student-life.jpg",
+          "text": "EduKick student life and welfare page",
+          "width": 1265,
+          "height": 712
+        },
+        {
+          "kind": "figcaption",
+          "text": "Student life — accommodation, support and family communication"
+        },
+        {
+          "kind": "h3",
+          "text": "Help families assess the experience."
+        },
+        {
+          "kind": "p",
+          "text": "Student-life and resource pages make practical support information part of the website journey."
+        },
+        {
+          "kind": "h3",
+          "text": "Keep enquiry and enrolment distinct."
+        },
+        {
+          "kind": "p",
+          "text": "The admissions content explains that reviewing fit, documentation and travel preparation follow the initial enquiry."
+        }
+      ]
+    },
+    {
+      "id": "delivery",
+      "nodes": [
+        {
+          "kind": "label",
+          "text": "PROJECT DELIVERY"
+        },
+        {
+          "kind": "h2",
+          "text": "One connected website experience."
+        },
+        {
+          "kind": "p",
+          "text": "End-to-end website design and development across academy and program information, supporting content and admissions entry points."
+        },
+        {
+          "kind": "h3",
+          "text": "Keep the structure usable on mobile."
+        },
+        {
+          "kind": "p",
+          "text": "The sampled mobile homepage retains the main proposition and enquiry actions. The program filters stack vertically, and the mobile menu expands academy destinations."
+        },
+        {
+          "kind": "image",
+          "src": "edukick-professional-phone-v1.png",
+          "text": "EduKick mobile homepage in a generated professional phone presentation",
+          "width": 887,
+          "height": 1774
+        },
+        {
+          "kind": "figcaption",
+          "text": "Generated device presentation · live layout reference"
+        }
+      ],
+      "scope": [
+        [
+          "UI/UX design",
+          "Information hierarchy, destination comparison, course browsing and contextual enquiry journeys."
+        ],
+        [
+          "Website development",
+          "Page implementation, program filtering, nested navigation and program-context enquiry preparation."
+        ]
+      ],
+      "liveUrl": "https://edukick.com/"
+    }
+  ]
+}
