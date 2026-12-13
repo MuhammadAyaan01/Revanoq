@@ -16,7 +16,7 @@ export default function Home() {
     <div className="home-opening">
       <section className="dark home-hero">
         <picture className="home-hero-scene">
-          <source media="(min-width:981px)" srcSet="/home-q-desktop.webp" width="1820" height="724"/>
+          <source media="(min-width:981px)" srcSet="/home-q-desktop.jpeg" width="1820" height="724"/>
           <source media="(min-width:601px)" srcSet="/home-q-tablet.webp" width="1380" height="724"/>
           <img src="/home-q-mobile.webp" alt="" width="1100" height="724" fetchPriority="high"/>
         </picture>
@@ -58,24 +58,41 @@ export default function Home() {
     </section>
     <HomeProcess/>
     <BeyondLaunch/>
-    <section className="wrap section split home-studio">
-      <img src="/studio-blueprint-landscape.webp" width="1728" height="910" alt="" loading="lazy"/>
-      <div><h2>One connected approach. Clear accountability.</h2><p>Strategy, design, development and SEO planned around your business.</p>
-        <ul><li>Clear milestones</li><li>Defined scope</li><li>Consistent communication</li></ul>
-        <Link href="/about">About the studio ↗</Link>
+    <section className="home-studio" id="studio-approach" aria-labelledby="studio-approach-heading">
+      <div className="wrap">
+        <div className="home-studio-layout">
+          <picture className="home-studio-art">
+            <source media="(min-width: 981px)" srcSet="/studio-blueprint-portrait.webp"/>
+            <img src="/studio-blueprint-landscape.webp" width="1728" height="910" alt="" loading="lazy" decoding="async"/>
+          </picture>
+          <div className="home-studio-copy">
+            <h2 id="studio-approach-heading">One connected<br/> approach. Clear<br/> accountability.</h2>
+            <p>Strategy, design, development and SEO planned around your business.</p>
+            <ul role="list">
+              <li>Clear milestones</li>
+              <li>Defined scope</li>
+              <li>Consistent communication</li>
+            </ul>
+            <Link href="/about">About the studio <span aria-hidden="true">↗</span></Link>
+          </div>
+        </div>
       </div>
     </section>
     <section className="home-faq" id="fit-and-faq" aria-labelledby="fit-heading">
       <div className="wrap home-faq-layout">
         <div className="home-faq-intro">
-          <h2 id="fit-heading">A good fit starts with the right conversation.</h2>
+          <h2 id="fit-heading">A good fit starts<br/> with the right<br/> conversation.</h2>
           <p>For businesses ready to improve their digital presence.</p>
         </div>
-        <img className="faq-art" src="/faq-mineral.webp" alt="" width="489" height="135" loading="lazy"/>
         <Questions items={faq} firstOpen/>
       </div>
     </section>
     <section className="dark home-finale" id="project-enquiry" aria-labelledby="project-enquiry-heading">
+      <picture className="home-finale-art" aria-hidden="true">
+        <source media="(max-width: 600px)" srcSet="/enquiry-scene-mobile.webp"/>
+        <source media="(max-width: 980px)" srcSet="/enquiry-scene-tablet.webp"/>
+        <img src="/enquiry-scene-desktop.webp" width="1983" height="793" alt="" loading="lazy" decoding="async"/>
+      </picture>
       <div className="wrap home-finale-inner">
         <div className="home-finale-copy">
           <h2 id="project-enquiry-heading">Your next<br/>chapter<br/>starts here.</h2>

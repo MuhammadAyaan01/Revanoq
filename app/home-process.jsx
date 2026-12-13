@@ -30,8 +30,16 @@ export function BeyondLaunch() {
         </div>
         <div className="beyond-chart">
           <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-            <path className="beyond-path-wide" d="M0 91 Q5 84 12 82 C23 76 29 64 38 57 S55 39 66 32 S84 13 94 9 Q97 8 100 8"/>
-            <path className="beyond-path-narrow" d="M18 89 L24 63 L30 37 L36 11"/>
+            <defs>
+              <linearGradient id="beyond-path-signal">
+                <stop stopColor="var(--lime)" stopOpacity="0"/>
+                <stop offset=".12" stopColor="var(--lime)"/>
+                <stop offset=".94" stopColor="var(--lime)"/>
+                <stop offset="1" stopColor="var(--lime)" stopOpacity=".65"/>
+              </linearGradient>
+            </defs>
+            <path className="beyond-path-wide" d="M0 87 C6 83 11 76 16 76 C23 76 28 63 39 60 C47 58 53 46 63 42 C72 39 78 26 88 23 Q94 21 100 20"/>
+            <path className="beyond-path-narrow" d="M18 88 Q21 75 23 62 Q26 49 28 36 Q31 23 33 10"/>
           </svg>
           <ol>
             {milestones.map(label => <li key={label}><span>{label}</span></li>)}
